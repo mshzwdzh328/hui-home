@@ -1,0 +1,163 @@
+[
+  {
+    "city": "chengdu",
+    "name": "成都",
+    "scope": "成都中心城区（人民公园、锦里、玉林、大慈寺、东郊记忆周边）",
+    "file": "/maps/chengdu.json",
+    "sourceName": "OpenFreeMap / OpenMapTiles / OpenStreetMap",
+    "sourceUrl": "https://openfreemap.org/",
+    "dataSourceUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0 (OpenStreetMap Data) & CC BY 4.0 (OpenMapTiles Schema)",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+    "tileZoom": 14,
+    "tileCount": 24,
+    "tilesRange": "12926-12931 / 6723-6726",
+    "bbox": {
+      "minLat": 30.619,
+      "maxLat": 30.69461,
+      "minLng": 104.01855,
+      "maxLng": 104.15039
+    },
+    "bytes": 523092,
+    "downloadedAt": "2026-12-06",
+    "modifications": "Extracted small-area zoom-14 vector geometry (water, parks, roads, bridges, buildings, Chinese labels) into compact offline Web-Mercator JSON for local rendering without runtime map APIs."
+  },
+  {
+    "city": "chongqing",
+    "name": "重庆",
+    "scope": "重庆渝中半岛核心区（洪崖洞、千厮门大桥、朝天门、解放碑、东水门大桥周边）",
+    "file": "/maps/chongqing.json",
+    "sourceName": "OpenFreeMap / OpenMapTiles / OpenStreetMap",
+    "sourceUrl": "https://openfreemap.org/",
+    "dataSourceUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0 (OpenStreetMap Data) & CC BY 4.0 (OpenMapTiles Schema)",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+    "tileZoom": 14,
+    "tileCount": 9,
+    "tilesRange": "13041-13043 / 6781-6783",
+    "bbox": {
+      "minLat": 29.53523,
+      "maxLat": 29.59257,
+      "minLng": 106.54541,
+      "maxLng": 106.61133
+    },
+    "bytes": 285530,
+    "downloadedAt": "2026-12-06",
+    "modifications": "Extracted small-area zoom-14 vector geometry (water, parks, roads, bridges, buildings, Chinese labels) into compact offline Web-Mercator JSON for local rendering without runtime map APIs."
+  },
+  {
+    "city": "shanghai",
+    "name": "上海",
+    "scope": "上海浦江两岸核心区（东方明珠、陆家嘴、外滩、外白渡桥周边）",
+    "file": "/maps/shanghai.json",
+    "sourceName": "OpenFreeMap / OpenMapTiles / OpenStreetMap",
+    "sourceUrl": "https://openfreemap.org/",
+    "dataSourceUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0 (OpenStreetMap Data) & CC BY 4.0 (OpenMapTiles Schema)",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+    "tileZoom": 14,
+    "tileCount": 6,
+    "tilesRange": "13720-13722 / 6693-6694",
+    "bbox": {
+      "minLat": 31.2222,
+      "maxLat": 31.25977,
+      "minLng": 121.46484,
+      "maxLng": 121.53076
+    },
+    "bytes": 434199,
+    "downloadedAt": "2026-12-06",
+    "modifications": "Extracted small-area zoom-14 vector geometry (water, parks, roads, bridges, buildings, Chinese labels) into compact offline Web-Mercator JSON for local rendering without runtime map APIs."
+  },
+  {
+    "city": "los-angeles",
+    "name": "Los Angeles",
+    "scope": "Central & Eastside Los Angeles (Griffith Park, Silver Lake, Echo Park, Historic Core, Arts District)",
+    "file": "/maps/los-angeles.json",
+    "sourceName": "OpenFreeMap / OpenMapTiles / OpenStreetMap",
+    "sourceUrl": "https://openfreemap.org/",
+    "dataSourceUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0 (OpenStreetMap Data) & CC BY 4.0 (OpenMapTiles Schema)",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+    "tileZoom": 14,
+    "tileCount": 30,
+    "tilesRange": "2807-2811 / 6538-6543",
+    "bbox": {
+      "minLat": 34.01624,
+      "maxLat": 34.12545,
+      "minLng": -118.32275,
+      "maxLng": -118.21289
+    },
+    "bytes": 808846,
+    "downloadedAt": "2026-12-07",
+    "modifications": "Extracted small-area zoom-14 vector geometry (water, parks, roads, bridges, buildings, English labels) into compact offline Web-Mercator JSON matching the Chengdu offline map standard."
+  },
+  {
+    "city": "tokyo",
+    "name": "Tokyo",
+    "scope": "Central & East Tokyo (Imperial Palace, Marunouchi, Ginza, Ochanomizu, Kappabashi, Asakusa & Sumida River)",
+    "file": "/maps/tokyo.json",
+    "sourceName": "OpenFreeMap / OpenMapTiles / OpenStreetMap",
+    "sourceUrl": "https://openfreemap.org/",
+    "dataSourceUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0 (OpenStreetMap Data) & CC BY 4.0 (OpenMapTiles Schema)",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+    "tileZoom": 14,
+    "tileCount": 16,
+    "tilesRange": "14551-14554 / 6449-6452",
+    "bbox": {
+      "minLat": 35.6573,
+      "maxLat": 35.72868,
+      "minLng": 139.72412,
+      "maxLng": 139.81201
+    },
+    "bytes": 727659,
+    "downloadedAt": "2026-12-07",
+    "modifications": "Extracted small-area zoom-14 vector geometry (water, parks, roads, bridges, buildings, English/Latin labels) into compact offline Web-Mercator JSON matching the Chengdu and Los Angeles offline map standard."
+  },
+  {
+    "city": "seoul",
+    "name": "Seoul",
+    "scope": "Historic Central Seoul (Gyeongbokgung, Bukchon, Gyedong, Cheonggyecheon, DDP & Namsan Park)",
+    "file": "/maps/seoul.json",
+    "sourceName": "OpenFreeMap / OpenMapTiles / OpenStreetMap",
+    "sourceUrl": "https://openfreemap.org/",
+    "dataSourceUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0 (OpenStreetMap Data) & CC BY 4.0 (OpenMapTiles Schema)",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+    "tileZoom": 14,
+    "tileCount": 9,
+    "tilesRange": "13970-13972 / 6343-6345",
+    "bbox": {
+      "minLat": 37.54458,
+      "maxLat": 37.59682,
+      "minLng": 126.95801,
+      "maxLng": 127.02393
+    },
+    "bytes": 546571,
+    "downloadedAt": "2026-12-07",
+    "modifications": "Extracted small-area zoom-14 vector geometry (water, parks, roads, bridges, buildings, English/Latin labels) into compact offline Web-Mercator JSON matching the Chengdu and Los Angeles offline map standard."
+  },
+  {
+    "city": "lisbon",
+    "name": "Lisbon",
+    "scope": "Historic & Waterfront Lisbon (Alfama, Castelo, Mouraria, Baixa, Bica, Estrela, Alcântara & Tagus River)",
+    "file": "/maps/lisbon.json",
+    "sourceName": "OpenFreeMap / OpenMapTiles / OpenStreetMap",
+    "sourceUrl": "https://openfreemap.org/",
+    "dataSourceUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0 (OpenStreetMap Data) & CC BY 4.0 (OpenMapTiles Schema)",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/",
+    "tileZoom": 14,
+    "tileCount": 15,
+    "tilesRange": "7773-7777 / 6277-6279",
+    "bbox": {
+      "minLat": 38.68551,
+      "maxLat": 38.73695,
+      "minLng": -9.20654,
+      "maxLng": -9.09668
+    },
+    "bytes": 413286,
+    "downloadedAt": "2026-12-07",
+    "modifications": "Extracted small-area zoom-14 vector geometry (water, parks, roads, bridges, buildings, English/Latin labels) into compact offline Web-Mercator JSON matching the Chengdu and Los Angeles offline map standard."
+  }
+]

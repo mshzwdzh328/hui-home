@@ -1,0 +1,208 @@
+[
+  {
+    "city": "chengdu",
+    "motif": "竹叶间吃竹子的大熊猫",
+    "file": "/media/chengdu-icon-film.mp4",
+    "creditsUrl": "/media-credits.html#chengdu",
+    "footerLabel": "影像 / edwardng.raw · 作品与署名 ↗",
+    "width": 900,
+    "height": 1800,
+    "fps": 25,
+    "duration": 10.08,
+    "bytes": 8767947,
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "downloadedAt": "2026-12-06",
+    "modifications": "City-icon selection; real recorded motion and subject-aware vertical crop. Natural playback with a direct loop reset; no head/tail frame blending. Chongqing uses a 0.3s dissolve between its two shots.",
+    "sources": [
+      {
+        "id": 13039682,
+        "title": "竹叶间的大熊猫 · 平视进食",
+        "author": "Edward Ng / edwardng.raw",
+        "source": "https://www.pexels.com/video/a-panda-bear-eating-bamboo-leaves-13039682/",
+        "original": "https://videos.pexels.com/video-files/13039682/13039682-hd_1920_1080_50fps.mp4",
+        "trim": "14–24 seconds",
+        "cropX": 0.66,
+        "locationScope": "成都城市意象；原作未标明具体拍摄园区，不据此声称野生或某个动物园"
+      }
+    ]
+  },
+  {
+    "city": "chongqing",
+    "motif": "洪崖洞与跨江大桥",
+    "file": "/media/chongqing-icon-film.mp4",
+    "creditsUrl": "/media-credits.html#chongqing",
+    "footerLabel": "实拍城市影像 / 作品与署名 ↗",
+    "width": 900,
+    "height": 1800,
+    "fps": 25,
+    "duration": 14.16,
+    "bytes": 8599374,
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "downloadedAt": "2026-12-06",
+    "modifications": "City-icon selection; real recorded motion and subject-aware vertical crop. Natural playback with a direct loop reset; no head/tail frame blending. Chongqing uses a 0.3s dissolve between its two shots.",
+    "sources": [
+      {
+        "id": 36323522,
+        "title": "洪崖洞 · 金色楼阁",
+        "author": "LayG Traveller",
+        "source": "https://www.pexels.com/video/illuminated-hongya-cave-in-chongqing-at-night-36323522/",
+        "original": "https://videos.pexels.com/video-files/36323522/15404678_3840_2160_60fps.mp4",
+        "trim": "1.5–8.5 seconds",
+        "cropX": 0.4,
+        "locationScope": "重庆实拍"
+      },
+      {
+        "id": 39742513,
+        "title": "跨江大桥 · 江面夜景",
+        "author": "LayG Traveller",
+        "source": "https://www.pexels.com/video/stunning-night-view-of-chongqing-bridge-39742513/",
+        "original": "https://videos.pexels.com/video-files/39742513/16946860_3840_2160_50fps.mp4",
+        "trim": "0.5–7.8 seconds",
+        "cropX": 0.52,
+        "locationScope": "重庆实拍"
+      }
+    ]
+  },
+  {
+    "city": "shanghai",
+    "motif": "东方明珠夜景",
+    "file": "/media/shanghai-icon-film.mp4",
+    "creditsUrl": "/media-credits.html#shanghai",
+    "footerLabel": "实拍城市影像 / 作品与署名 ↗",
+    "width": 900,
+    "height": 1800,
+    "fps": 25,
+    "duration": 11.24,
+    "bytes": 5858308,
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "downloadedAt": "2026-12-06",
+    "modifications": "City-icon selection; real recorded motion and subject-aware vertical crop. Natural playback with a direct loop reset; no head/tail frame blending. Chongqing uses a 0.3s dissolve between its two shots.",
+    "sources": [
+      {
+        "id": 33009785,
+        "title": "东方明珠 · 浦江夜色",
+        "author": "Maciej Głowiński",
+        "source": "https://www.pexels.com/video/stunning-night-view-of-shanghai-city-skyline-33009785/",
+        "original": "https://videos.pexels.com/video-files/33009785/14074717_3840_2160_25fps.mp4",
+        "trim": "0.4–11.5 seconds",
+        "cropX": 0.3,
+        "locationScope": "上海陆家嘴实拍"
+      }
+    ]
+  },
+  {
+    "city": "tokyo",
+    "motif": "Illuminated Tokyo Tower & Night Skyline",
+    "file": "/media/tokyo-icon-film.mp4",
+    "creditsUrl": "/media-credits.html#tokyo",
+    "footerLabel": "Film / Mixkit Stock Video ↗",
+    "width": 720,
+    "height": 1440,
+    "fps": 25,
+    "duration": 7.04,
+    "bytes": 1001979,
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadedAt": "2026-12-07",
+    "modifications": "Subject-centered vertical 1:2 crop (720x1440, 25fps, H.264 faststart, muted) for offline mobile Explore playback.",
+    "sources": [
+      {
+        "id": "20061",
+        "title": "Tokyo cityscape at night with illuminated tower",
+        "author": "Mixkit Stock Video",
+        "source": "https://mixkit.co/free-stock-video/tokyo-cityscape-at-night-with-illuminated-tower-20061/",
+        "original": "https://assets.mixkit.co/videos/20061/20061-720.mp4",
+        "trim": "0.0–7.0 seconds",
+        "cropX": 0.16,
+        "locationScope": "Tokyo night cityscape"
+      }
+    ]
+  },
+  {
+    "city": "seoul",
+    "motif": "Han River & Seoul Sunset to Night",
+    "file": "/media/seoul-icon-film.mp4",
+    "creditsUrl": "/media-credits.html#seoul",
+    "footerLabel": "Film / Mixkit Stock Video ↗",
+    "width": 720,
+    "height": 1440,
+    "fps": 25,
+    "duration": 9.0,
+    "bytes": 1299851,
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadedAt": "2026-12-07",
+    "modifications": "Subject-centered vertical 1:2 crop (720x1440, 25fps, H.264 faststart, muted) for offline mobile Explore playback.",
+    "sources": [
+      {
+        "id": "30146",
+        "title": "From sunset to night Seoul cityscape",
+        "author": "Mixkit Stock Video",
+        "source": "https://mixkit.co/free-stock-video/from-sunset-to-night-seoul-cityscape-30146/",
+        "original": "https://assets.mixkit.co/videos/30146/30146-720.mp4",
+        "trim": "0.0–9.0 seconds",
+        "cropX": 0.45,
+        "locationScope": "Seoul Han River cityscape"
+      }
+    ]
+  },
+  {
+    "city": "lisbon",
+    "motif": "Carris Yellow Tram in Historic Lisbon",
+    "file": "/media/lisbon-icon-film.mp4",
+    "creditsUrl": "/media-credits.html#lisbon",
+    "footerLabel": "Film / _morgado ↗",
+    "width": 720,
+    "height": 1440,
+    "fps": 25,
+    "duration": 8.76,
+    "bytes": 3851945,
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "downloadedAt": "2026-12-07",
+    "modifications": "Subject-centered vertical 1:2 crop (720x1440, 25fps, H.264 faststart, muted) for offline mobile Explore playback.",
+    "sources": [
+      {
+        "id": "lisbon",
+        "title": "Lisboa Carris (40267618395).webm",
+        "author": "_morgado",
+        "source": "https://commons.wikimedia.org/wiki/File:Lisboa_Carris_(40267618395).webm",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Lisboa_Carris_%2840267618395%29.webm",
+        "trim": "0.0–8.8 seconds",
+        "cropX": 0.5,
+        "locationScope": "Poço do Borratém, Lisbon"
+      }
+    ]
+  },
+  {
+    "city": "los-angeles",
+    "motif": "Pacific Coast Highway Dusk in Los Angeles",
+    "file": "/media/los-angeles-icon-film.mp4",
+    "creditsUrl": "/media-credits.html#los-angeles",
+    "footerLabel": "Film / Mixkit Stock Video ↗",
+    "width": 720,
+    "height": 1440,
+    "fps": 25,
+    "duration": 9.0,
+    "bytes": 1037080,
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadedAt": "2026-12-07",
+    "modifications": "Subject-centered vertical 1:2 crop (720x1440, 25fps, H.264 faststart, muted) for offline mobile Explore playback.",
+    "sources": [
+      {
+        "id": "30197",
+        "title": "Highway near the seashore in LA",
+        "author": "Mixkit Stock Video",
+        "source": "https://mixkit.co/free-stock-video/highway-near-the-seashore-in-la-30197/",
+        "original": "https://assets.mixkit.co/videos/30197/30197-720.mp4",
+        "trim": "0.0–9.0 seconds",
+        "cropX": 0.42,
+        "locationScope": "Los Angeles Pacific coast"
+      }
+    ]
+  }
+]
