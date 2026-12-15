@@ -53,6 +53,14 @@
   .item i{font-style:normal;color:var(--dim);font-size:13px;text-align:right}
   .item a{color:var(--gold);text-decoration:none}
   .item a:hover,.item a:focus-visible{text-decoration:underline}
+  .yonder-project{display:block}
+  .yonder-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .yonder-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+  .yonder-links a{
+    display:inline-flex;align-items:center;min-height:44px;padding:0 12px;
+    border:1px solid var(--line);border-radius:4px;font-size:14px;
+  }
+  .yonder-links a:hover,.yonder-links a:focus-visible{border-color:var(--gold)}
   footer{
     margin-top:52px;color:var(--dim);font-size:13px;line-height:1.9;letter-spacing:.08em;
   }
@@ -76,7 +84,13 @@
     <h2>在做的事 · PROJECTS</h2>
     <div class="item"><b>渊默</b><i>电影美学文化传媒</i></div>
     <div class="item"><b>伴语 VESPER</b><i>AI 陪伴产品</i></div>
-    <div class="item"><b><a href="/7007/">7007 / YONDER</a></b><i>城市探索应用</i></div>
+    <div class="item yonder-project">
+      <div class="yonder-title"><b>7007 / YONDER</b><i>城市探索应用</i></div>
+      <nav class="yonder-links" aria-label="YONDER 访问入口">
+        <a href="/7007/">移动端</a>
+        <a href="https://yonder-official.yonder-7007.workers.dev/">官网</a>
+      </nav>
+    </div>
   </section>
 
   <footer>
