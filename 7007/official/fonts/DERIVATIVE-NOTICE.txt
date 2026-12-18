@@ -1,0 +1,7 @@
+Yonder Han SC is a local web subset derived from Adobe Source Han Sans SC.
+Internal family renamed to respect the reserved font name Source.
+Original copyright and SIL Open Font License remain in SourceHanSans-LICENSE.txt.
+Glyph designs and variable weight behavior are retained; Basic Latin, CJK Unified Ideographs and relevant punctuation are included.
+The application uses these Source Han Sans SC glyphs for Chinese and Inter for English.
+
+2026-12-11: Further character subset for the YONDER official website, preserving the Yonder Han SC family name and OFL license.

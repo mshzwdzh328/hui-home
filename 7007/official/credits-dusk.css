@@ -1,0 +1,29 @@
+@media (min-width: 1024px) {
+  @font-face {
+    font-family: Inter;
+    src: url('/fonts/Inter-latin-var.woff2') format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Yonder Han SC';
+    src: url('/fonts/YonderHanSC-Official.woff2') format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
+  }
+  html, body { color: #16241B; background: #F2EDE3; }
+  body {
+    font-family: Inter, 'Yonder Han SC', system-ui, sans-serif;
+    font-size: 16px;
+    max-width: 910px;
+    padding: 54px 48px 66px;
+  }
+  h1 { font-size: clamp(52px, 6vw, 84px); margin: 38px 0 22px; line-height: 1.1; letter-spacing: -.055em; }
+  h2 { font-size: 27px; margin: 34px 0 10px; padding-top: 21px; border-top: 1px solid #D8D0BE; letter-spacing: -.02em; }
+  body > a:first-child { display: inline-block; min-height: 44px; font-weight: 650; }
+  a { color: #A2422B; text-underline-offset: 4px; }
+  a:focus-visible { outline-color: #A2422B; }
+  small, .credit-alternate { color: #5A6B5E; }
+  .credit-alternate { display: block; font-size: 16px; font-weight: 500; letter-spacing: 0; margin: 11px 0 0; }
+  .credits-meta { padding-top: 19px; border-top: 1px solid #C9A227; margin-top: 40px; }
+}

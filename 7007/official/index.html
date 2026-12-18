@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="theme-color" content="#141914"/><title>yonder. 彼处 — 世界，不止于此。</title><meta name="description" content="从成都的一杯茶，到下一次不期而遇。YONDER 彼处，跟着好奇心走进一座城。"/><link rel="icon" href="/7007/official/favicon.svg"/><link rel="preload" href="/7007/official/fonts/Inter-latin-var.woff2" as="font" type="font/woff2" crossorigin/><link rel="preload" href="/7007/official/fonts/YonderHanSC-Official.woff2" as="font" type="font/woff2" crossorigin/><script>
+const poster = document.createElement('link');
+poster.rel = 'preload';
+poster.as = 'image';
+const params = new URLSearchParams(location.search);
+poster.href = params.get('film') === 'original'
+  ? '/7007/official/media/' + (params.get('lang') === 'en' ? 'los-angeles' : 'chengdu') + '-poster.webp'
+  : '/7007/official/media/yonder-wandering-poster' + (matchMedia('(max-width: 699px)').matches ? '-mobile' : '') + '.webp';
+document.head.append(poster);
+</script>  <script type="module" crossorigin src="/7007/official/assets/main-DQszDxFb.js"></script>
+  <link rel="modulepreload" crossorigin href="/7007/official/assets/dusk-paper-12yUAmLC.js">
+  <link rel="stylesheet" crossorigin href="/7007/official/assets/dusk-paper-k76xCnrP.css">
+</head><body><div id="root"></div><noscript>YONDER 需要启用 JavaScript。<a href="https://hui.kz.ci/7007/">进入应用 / Open app</a></noscript></body></html>
