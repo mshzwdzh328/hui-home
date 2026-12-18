@@ -14,28 +14,52 @@
     <link rel="icon" type="image/svg+xml" href="/7007/app-icon.svg" />
     <link rel="apple-touch-icon" href="/7007/app-icon.svg" />
     <title>yonder. 彼处 — 今天，去发现什么？</title>
-    <script type="module" crossorigin src="/7007/assets/index-DGeXIJV5.js"></script>
-    <link rel="modulepreload" crossorigin href="/7007/assets/react-runtime-5gKQzYzP.js">
-    <link rel="stylesheet" crossorigin href="/7007/assets/index-CPALkTH5.css">
+    <script>
+      const bootPreferences = (() => {
+        try {
+          return JSON.parse(localStorage.getItem('yonder.v2') ?? localStorage.getItem('yonder.v1') ?? 'null');
+        } catch {
+          return null;
+        }
+      })();
+      if (bootPreferences?.theme === 'light' && [1, 2].includes(Number(bootPreferences.version))) {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f2f4eb';
+      }
+    </script>
+    <style>
+      :root { background: #141914; }
+      :root[data-theme="light"] { background: #f2f4eb; }
+      #boot { box-sizing:border-box; min-height:100svh; max-width:430px; margin:auto; padding:72px 20px 32px; font:14px system-ui; color:#ebede3; background:#141914; }
+      #boot span { display:block; margin:20px 0; border-radius:6px; background:linear-gradient(125deg,#1b241b,#324833,#1b241b); }
+      :root[data-theme="light"] #boot { color:#202c22; background:#f2f4eb; }
+      :root[data-theme="light"] #boot span { background:linear-gradient(125deg,#e5ebdf,#d7e4d2,#e5ebdf); }
+      #boot span:nth-of-type(1) { width:65%; height:25px; }
+      #boot span:nth-of-type(2) { height:clamp(160px,35svh,360px); }
+      #boot span:nth-of-type(3) { width:85%; height:44px; }
+    </style>
+    <script type="module" crossorigin src="/7007/assets/index-CcWWNMsv.js"></script>
+    <link rel="modulepreload" crossorigin href="/7007/assets/react-runtime-Bnoid2Sc.js">
+    <link rel="stylesheet" crossorigin href="/7007/assets/index-Cuoz69Vj.css">
   </head>
   <body>
     <div id="root">
-      <div id="boot" role="status" style="display:grid;place-items:center;height:100svh;font:14px system-ui;color:#ebede3;background:linear-gradient(135deg,#141914,#253528)">YONDER</div>
+      <div id="boot" role="status" aria-busy="true">
+        <p id="boot-message">YONDER</p>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </div>
     </div>
     <script>
       const entry = new URL(location.hash.startsWith('#/') ? location.hash.slice(1) : location.href, location.origin);
       const city = entry.searchParams.get('city');
       const cities = {chengdu:'成都',chongqing:'重庆',shanghai:'上海','los-angeles':'Los Angeles',tokyo:'Tokyo',seoul:'Seoul',lisbon:'Lisbon'};
-      let language = entry.searchParams.get('lang');
-      if (!language) {
-        try { language = JSON.parse(localStorage.getItem('yonder.v2') || '{}').language; } catch {}
-      }
+      const language = entry.searchParams.get('lang') || bootPreferences?.language;
       const en = Object.hasOwn(cities, city) ? !['chengdu','chongqing','shanghai'].includes(city) : language === 'en';
       const page = entry.pathname.replace(/^\/7007\//, '/').split('/')[1];
-      const names = {explore:['探索','Explore'],journal:['足迹','Journal'],map:['地图','Map'],place:['地点详情','Place details'],'':['今日','Today']};
+      const names = {today:['今日','Today'],discover:['今日','Today'],explore:['探索','Explore'],journal:['足迹','Journal'],map:['地图','Map'],place:['地点详情','place details'],encounter:['相遇模式','Encounter'],search:['搜索','Search'],journey:['漫游路线','Routes'],archive:['本机设置','Settings'],'':['今日','Today']};
       const name = entry.pathname.includes('/journal/write/') ? ['记录此刻','Note'] : Object.hasOwn(names,page) ? names[page] : ['页面','Page'];
       const target = Object.hasOwn(cities,city) ? cities[city] + ' · ' : '';
-      document.getElementById('boot').textContent = target + (en ? 'Loading ' + name[1] + '…' : name[0] + '加载中…');
-    </script>
+      document.getElementById('boot-message').textContent = target + (en ? 'Loading ' + name[1] + '…' : name[0] + '加载中…');
+    </script>
   </body>
 </html>
