@@ -3,3 +3,5 @@ Internal family renamed to respect the reserved font name Source.
 Original copyright and SIL Open Font License remain in SourceHanSans-LICENSE.txt.
 Glyph designs and variable weight behavior are retained; Basic Latin, CJK Unified Ideographs and relevant punctuation are included.
 The application uses these Source Han Sans SC glyphs for Chinese and Inter for English.
+
+2026-12-22: YonderHanSC-Today and YonderHanSC-Other are further web subsets of Yonder Han SC. Both retain the renamed family, original license and variable weight axis. Characters outside the interface fall back to system fonts.

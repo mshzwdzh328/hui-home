@@ -13,6 +13,7 @@
     />
     <link rel="icon" type="image/svg+xml" href="/7007/app-icon.svg" />
     <link rel="apple-touch-icon" href="/7007/app-icon.svg" />
+    <link rel="preload" href="/7007/fonts/Inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
     <title>yonder. 彼处 — 今天，去发现什么？</title>
     <script>
       const bootPreferences = (() => {
@@ -38,9 +39,9 @@
       #boot span:nth-of-type(2) { height:clamp(160px,35svh,360px); }
       #boot span:nth-of-type(3) { width:85%; height:44px; }
     </style>
-    <script type="module" crossorigin src="/7007/assets/index-CcWWNMsv.js"></script>
+    <script type="module" crossorigin src="/7007/assets/index-D2T9Is_X.js"></script>
     <link rel="modulepreload" crossorigin href="/7007/assets/react-runtime-Bnoid2Sc.js">
-    <link rel="stylesheet" crossorigin href="/7007/assets/index-Cuoz69Vj.css">
+    <link rel="stylesheet" crossorigin href="/7007/assets/index-DpnJcDSc.css">
   </head>
   <body>
     <div id="root">
@@ -60,6 +61,6 @@
       const name = entry.pathname.includes('/journal/write/') ? ['记录此刻','Note'] : Object.hasOwn(names,page) ? names[page] : ['页面','Page'];
       const target = Object.hasOwn(cities,city) ? cities[city] + ' · ' : '';
       document.getElementById('boot-message').textContent = target + (en ? 'Loading ' + name[1] + '…' : name[0] + '加载中…');
-    </script>
+    </script>
   </body>
 </html>
