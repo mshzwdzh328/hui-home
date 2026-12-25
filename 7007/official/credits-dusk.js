@@ -35,15 +35,11 @@ function localize() {
     const intro = subtitle.nextElementSibling;
     const [zh, en] = [...intro.childNodes].filter(node => node.nodeType === Node.TEXT_NODE).map(node => node.textContent);
     intro.replaceChildren(en, document.createElement('br'), zh);
-    const cityHeading = [...document.querySelectorAll('h2')].find(heading => heading.textContent.startsWith('City films'));
-    const cityNotes = cityHeading.nextElementSibling;
-    const translation = document.createElement('p');
-    translation.lang = 'en';
-    const fullCredits = cityNotes.querySelector('a').cloneNode(true);
-    fullCredits.textContent = 'full app media credits';
-    translation.append('The gallery reuses films and photography from the YONDER app. See the ', fullCredits,
-      ' for creators, sources and licenses. Screenshots show the actual Chinese and English editions. Some features use demo content.');
-    cityNotes.before(translation);
+    for (const paragraph of document.querySelectorAll('h2 + p')) {
+      if (paragraph.children.length !== 1 || !paragraph.querySelector('br')) continue;
+      const [first, separator, last] = paragraph.childNodes;
+      if (first && last) paragraph.replaceChildren(last, separator, first);
+    }
   }
   document.body.lastElementChild.classList.add('credits-meta');
 }
